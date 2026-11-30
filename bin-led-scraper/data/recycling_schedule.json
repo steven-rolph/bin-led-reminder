@@ -1,31 +1,13 @@
 {
   "metadata": {
-    "last_updated": "2026-11-23T16:41:21.226858",
-    "total_collections": 15
+    "last_updated": "2026-11-30T17:37:15.844797",
+    "total_collections": 13
   },
   "collections": [
     {
-      "date": "Thu - 26 Nov 2026",
-      "date_parsed": "2026-11-26T00:00:00",
-      "bin_type": "OUTDOOR FOOD CADDY",
-      "day_of_week": "Thursday"
-    },
-    {
-      "date": "Thu - 26 Nov 2026",
-      "date_parsed": "2026-11-26T00:00:00",
-      "bin_type": "RECYCLING BIN - 240L",
-      "day_of_week": "Thursday"
-    },
-    {
       "date": "Thu - 03 Dec 2026",
       "date_parsed": "2026-12-03T00:00:00",
       "bin_type": "OUTDOOR FOOD CADDY",
-      "day_of_week": "Thursday"
-    },
-    {
-      "date": "Thu - 03 Dec 2026",
-      "date_parsed": "2026-12-03T00:00:00",
-      "bin_type": "GARDEN WASTE BIN",
       "day_of_week": "Thursday"
     },
     {
@@ -35,6 +17,12 @@
       "day_of_week": "Thursday"
     },
     {
+      "date": "Thu - 03 Dec 2026",
+      "date_parsed": "2026-12-03T00:00:00",
+      "bin_type": "GARDEN WASTE BIN",
+      "day_of_week": "Thursday"
+    },
+    {
       "date": "Thu - 10 Dec 2026",
       "date_parsed": "2026-12-10T00:00:00",
       "bin_type": "OUTDOOR FOOD CADDY",
@@ -50,12 +38,6 @@
       "date": "Thu - 17 Dec 2026",
       "date_parsed": "2026-12-17T00:00:00",
       "bin_type": "OUTDOOR FOOD CADDY",
-      "day_of_week": "Thursday"
-    },
-    {
-      "date": "Thu - 17 Dec 2026",
-      "date_parsed": "2026-12-17T00:00:00",
-      "bin_type": "GARDEN WASTE BIN",
       "day_of_week": "Thursday"
     },
     {
@@ -85,14 +67,20 @@
     {
       "date": "Mon - 04 Jan 2027",
       "date_parsed": "2027-01-04T00:00:00",
-      "bin_type": "GARDEN WASTE BIN",
+      "bin_type": "RUBBISH BIN - 180L",
       "day_of_week": "Monday"
     },
     {
-      "date": "Mon - 04 Jan 2027",
-      "date_parsed": "2027-01-04T00:00:00",
-      "bin_type": "RUBBISH BIN - 180L",
-      "day_of_week": "Monday"
+      "date": "Sat - 09 Jan 2027",
+      "date_parsed": "2027-01-09T00:00:00",
+      "bin_type": "OUTDOOR FOOD CADDY",
+      "day_of_week": "Saturday"
+    },
+    {
+      "date": "Sat - 09 Jan 2027",
+      "date_parsed": "2027-01-09T00:00:00",
+      "bin_type": "RECYCLING BIN - 240L",
+      "day_of_week": "Saturday"
     }
   ]
 }
