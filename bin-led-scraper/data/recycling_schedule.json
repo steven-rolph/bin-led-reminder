@@ -1,21 +1,9 @@
 {
   "metadata": {
-    "last_updated": "2026-12-14T23:43:37.480278",
-    "total_collections": 13
+    "last_updated": "2026-12-21T13:42:34.459993",
+    "total_collections": 14
   },
   "collections": [
-    {
-      "date": "Thu - 17 Dec 2026",
-      "date_parsed": "2026-12-17T00:00:00",
-      "bin_type": "OUTDOOR FOOD CADDY",
-      "day_of_week": "Thursday"
-    },
-    {
-      "date": "Thu - 17 Dec 2026",
-      "date_parsed": "2026-12-17T00:00:00",
-      "bin_type": "RUBBISH BIN - 180L",
-      "day_of_week": "Thursday"
-    },
     {
       "date": "Thu - 24 Dec 2026",
       "date_parsed": "2026-12-24T00:00:00",
@@ -79,6 +67,24 @@
     {
       "date": "Thu - 28 Jan 2027",
       "date_parsed": "2027-01-28T00:00:00",
+      "bin_type": "OUTDOOR FOOD CADDY",
+      "day_of_week": "Thursday"
+    },
+    {
+      "date": "Thu - 28 Jan 2027",
+      "date_parsed": "2027-01-28T00:00:00",
+      "bin_type": "RUBBISH BIN - 180L",
+      "day_of_week": "Thursday"
+    },
+    {
+      "date": "Thu - 28 Jan 2027",
+      "date_parsed": "2027-01-28T00:00:00",
+      "bin_type": "GARDEN WASTE BIN",
+      "day_of_week": "Thursday"
+    },
+    {
+      "date": "Thu - 04 Feb 2027",
+      "date_parsed": "2027-02-04T00:00:00",
       "bin_type": "OUTDOOR FOOD CADDY",
       "day_of_week": "Thursday"
     }
